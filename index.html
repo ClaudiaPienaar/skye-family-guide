@@ -370,26 +370,9 @@ body.searching .more-btn{display:none!important}
   section.sec{break-inside:avoid-page;padding-top:24px}
 }
 
-/* Policy Guide pop-out */
-.pg-fab{position:fixed;right:20px;bottom:76px;z-index:30;display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-weight:600;font-size:15px;color:var(--navy);background:var(--sun);border:0;border-radius:999px;padding:11px 18px;box-shadow:0 6px 18px rgba(30,59,93,.22);cursor:pointer}
-.pg-fab:hover,.pg-fab:focus-visible{background:#fff;outline:2px solid var(--sun)}
-.pg-open{background:none;border:0;padding:0;font:inherit;color:var(--sky);font-weight:700;text-decoration:underline;cursor:pointer}
-.pg-scrim{position:fixed;inset:0;z-index:60;background:rgba(27,39,51,.45);display:flex;justify-content:flex-end}
-.pg-scrim[hidden]{display:none}
-.pg-panel{width:min(420px,100%);height:100%;background:#fff;box-shadow:-8px 0 30px rgba(0,0,0,.18);display:flex;flex-direction:column;animation:pgIn .22s ease-out}
-@keyframes pgIn{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
-.pg-head{background:var(--navy);color:#fff;padding:22px 22px 18px;position:relative}
-.pg-head .label{color:var(--sun);font-family:var(--display);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 4px}
-.pg-head h2{color:#fff;margin:0;font-size:26px}
-.pg-x{position:absolute;top:14px;right:14px;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:999px;width:36px;height:36px;font-size:20px;line-height:1;cursor:pointer}
-.pg-body{padding:22px;overflow:auto;flex:1}
-.pg-body p{margin:0 0 14px}
-.pg-body ul{margin:0 0 18px;padding-left:20px}
-.pg-body li{margin:0 0 6px}
-.pg-go{display:block;text-align:center;background:var(--sky);color:#fff;font-family:var(--display);font-weight:600;font-size:16px;border-radius:999px;padding:13px 18px;text-decoration:none;margin:4px 0 12px}
-.pg-go:hover,.pg-go:focus-visible{background:var(--navy);color:#fff}
-.pg-note{font-size:13px;color:var(--muted)}
-@media print{.pg-fab,.pg-scrim{display:none!important}}
+/* Policy Guide section */
+.pg-go{display:block;text-align:center;background:var(--navy);color:#fff;font-family:var(--display);font-weight:600;font-size:16px;border-radius:999px;padding:13px 18px;text-decoration:none;margin:14px 0 12px}
+.pg-go:hover,.pg-go:focus-visible{background:var(--sky);color:#fff}
 </style>
 </head>
 <body data-phase="all">
@@ -422,6 +405,7 @@ body.searching .more-btn{display:none!important}
       <li><a href="#behaviour"><i class="dot" style="background:var(--pink)"></i>Behaviour and wellbeing</a></li>
       <li><a href="#safety"><i class="dot" style="background:var(--orange)"></i>Health, safety and events</a></li>
       <li><a href="#new"><i class="dot" style="background:var(--sun)"></i>Before day one</a></li>
+      <li><a href="#policy"><i class="dot" style="background:var(--navy)"></i>Policy Guide</a></li>
     </ol>
   </nav>
 
@@ -569,7 +553,7 @@ body.searching .more-btn{display:none!important}
     </div></details>
 
     <details data-s><summary>How to use this guide<small>Read it once fully, then come back when you need it</small></summary><div class="body">
-      <p>Read the guide in full at the start of your child's journey, return to it when questions arise, and use it to understand a process before escalating a concern. It works alongside formal school policies: the policies set out the legal and procedural requirements, and this guide explains how they work for families in practice. The full <button type="button" class="pg-open">Policy Guide</button> is available here and on the d6 under Resources.</p>
+      <p>Read the guide in full at the start of your child's journey, return to it when questions arise, and use it to understand a process before escalating a concern. It works alongside formal school policies: the policies set out the legal and procedural requirements, and this guide explains how they work for families in practice. The full <a href="#policy">Policy Guide</a> is linked in the last section of this guide and is on the d6 under Resources.</p>
       <p>The guide shows only the phases you chose when you first opened it, and remembers your choice on this device. To change it, use the Showing button at the top of the page. Where the rules differ between your children's phases, each version is labelled.</p>
     </div></details>
     </div>
@@ -605,7 +589,7 @@ body.searching .more-btn{display:none!important}
     <div class="card" data-s><p class="label">Replies</p><h3>24 to 36 hours</h3><p class="small">We aim to reply within 24 to 36 hours, excluding weekends and holidays. Some matters need investigation or consultation; you will receive an acknowledgement and next steps.</p></div>
     <div class="card pink" data-s><p class="label">Urgent</p><h3>Call 010 023 9045</h3><p class="small">Urgent means risk or safety: a safety or safeguarding concern, a medical emergency, or a serious incident. You can also email with URGENT in the subject line. Frustration or disagreement, however strong, follows the normal pathway.</p></div>
     <div class="card" data-s data-ph="prep high"><p class="label">Information</p><h3>The d6 app</h3><p class="small">The d6 is our one source of truth: policies, weekly previews, the Skye Calendar and your account. Most of the week's information is there by Monday morning, so please switch notifications on.</p></div>
-    <div class="card" data-s data-ph="pre"><p class="label">Information</p><h3>ClassDojo</h3><p class="small">ClassDojo is the Preschool's main channel: daily updates, photos, messages, newsletters and the weekly menu. Teachers do not communicate on WhatsApp. Policies, including the <button type="button" class="pg-open">Policy Guide</button>, are on the d6 under Resources.</p></div>
+    <div class="card" data-s data-ph="pre"><p class="label">Information</p><h3>ClassDojo</h3><p class="small">ClassDojo is the Preschool's main channel: daily updates, photos, messages, newsletters and the weekly menu. Teachers do not communicate on WhatsApp. Policies, including the <a href="#policy">Policy Guide</a>, are on the d6 under Resources.</p></div>
   </div>
 
   <div class="more">
@@ -1229,7 +1213,7 @@ body.searching .more-btn{display:none!important}
     <div class="card" data-s><h4>First aid and drills</h4><p class="small">Staff are trained in infant and child CPR and first aid. Every accident is recorded and you are informed. Fire drills are held once a term.</p></div>
     <div class="card" data-s><h4>CCTV and visitors</h4><p class="small">Cameras help keep everyone safe; footage is not released to parents or staff. All visitors sign in with security at the gate.</p></div>
   </div>
-  <details data-s data-ph="pre" style="margin-top:12px"><summary>Infectious illnesses<small>We follow Department of Health regulations</small></summary><div class="body"><p>Children stay home if they are diagnosed with, or have been in contact with, illnesses such as chickenpox, hand, foot and mouth disease, conjunctivitis, ringworm, impetigo (school sores), influenza, diarrhoeal illness or another notifiable condition. Please keep immunisations up to date and tell us promptly about illness. The full Health Policy is in the <button type="button" class="pg-open">Policy Guide</button>.</p></div></details>
+  <details data-s data-ph="pre" style="margin-top:12px"><summary>Infectious illnesses<small>We follow Department of Health regulations</small></summary><div class="body"><p>Children stay home if they are diagnosed with, or have been in contact with, illnesses such as chickenpox, hand, foot and mouth disease, conjunctivitis, ringworm, impetigo (school sores), influenza, diarrhoeal illness or another notifiable condition. Please keep immunisations up to date and tell us promptly about illness. The full Health Policy is in the <a href="#policy">Policy Guide</a>.</p></div></details>
 
   <div class="card yellow" data-s data-ph="prep high">
     <h3>Unwell or hurt at school?</h3>
@@ -1340,6 +1324,30 @@ body.searching .more-btn{display:none!important}
   </div>
 </section>
 
+<!-- POLICY -->
+<section id="policy" class="sec" data-sec>
+  <div class="sec-head"><span class="chip c-navy">11</span><div><h2>Policy Guide</h2><p class="short">The formal policies behind this guide, Board approved December 2026.</p></div></div>
+  <div class="grid g2">
+    <div class="card soft" data-s>
+      <p>This Family Guide explains how school works day to day. The <b>Policy Guide</b> sets out the formal policies behind it: the legal and procedural requirements that apply to every family.</p>
+      <p style="margin-top:12px">It is organised in five sections:</p>
+      <ul>
+        <li>Our core commitments: admissions, and the Student and Parent Codes of Conduct</li>
+        <li>Safeguarding and student wellbeing</li>
+        <li>Teaching, learning and academic expectations</li>
+        <li>Digital, privacy and records</li>
+        <li>Daily operations, including the dress code and attendance</li>
+      </ul>
+    </div>
+    <div class="card blue" data-s style="align-content:start">
+      <h3>Read the full Policy Guide</h3>
+      <p class="small">Search every policy, read a family summary of each, or download the full guide as a PDF.</p>
+      <a class="pg-go" href="https://skye-policy-guide.vercel.app" target="_blank" rel="noopener">Open the Policy Guide</a>
+      <p class="small muted">Opens in a new tab, so you can keep your place here. The Policy Guide is also on the d6 under Resources.</p>
+    </div>
+  </div>
+</section>
+
 <div class="empty" id="empty"><h3>No matches</h3><p class="muted">Try a simpler word, such as “late”, “phone” or “fees”, or call Reception on 010 023 9045.</p></div>
 </main>
 </div>
@@ -1372,19 +1380,6 @@ body.searching .more-btn{display:none!important}
 </div>
 <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Campus map, full size"><button type="button" class="lb-x">Close</button><img alt=""></div>
 
-<button type="button" class="pg-fab pg-open-btn" aria-haspopup="dialog" aria-controls="pg-pop"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h11l5 5v11H4z"/><path d="M15 4v5h5M8 13h8M8 17h6"/></svg><span>Policy Guide</span></button>
-<div class="pg-scrim" id="pg-pop" hidden role="dialog" aria-modal="true" aria-labelledby="pg-h">
-  <div class="pg-panel">
-    <div class="pg-head"><p class="label">Skye College 2027</p><h2 id="pg-h">Policy Guide</h2><button type="button" class="pg-x" aria-label="Close the Policy Guide panel">×</button></div>
-    <div class="pg-body">
-      <p>This Family Guide explains how school works day to day. The <b>Policy Guide</b> sets out the formal policies behind it: the legal and procedural requirements that apply to every family.</p>
-      <p>It is organised in five sections:</p>
-      <ul><li>Our core commitments: admissions, and the Student and Parent Codes of Conduct</li><li>Safeguarding and student wellbeing</li><li>Teaching, learning and academic expectations</li><li>Digital, privacy and records</li><li>Daily operations, including the dress code and attendance</li></ul>
-      <a class="pg-go" href="https://skye-policy-guide.vercel.app" target="_blank" rel="noopener">Open the Policy Guide</a>
-      <p class="pg-note">Opens in a new tab, so you can keep your place here. Policies reviewed and Board approved December 2026. The Policy Guide is also on the d6 under Resources.</p>
-    </div>
-  </div>
-</div>
 <a class="fab-home go-home" href="#start" aria-label="Back to Home"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span>Home</span></a>
 <script>
 (function(){
@@ -1571,16 +1566,6 @@ body.searching .more-btn{display:none!important}
 })();
 </script>
 
-<script>
-(function(){
-  var pop=document.getElementById('pg-pop'), last=null;
-  function open(e){ if(e) e.preventDefault(); last=document.activeElement; pop.hidden=false; document.body.style.overflow='hidden'; pop.querySelector('.pg-go').focus(); }
-  function close(){ pop.hidden=true; document.body.style.overflow=''; if(last&&last.focus) last.focus(); }
-  document.querySelectorAll('.pg-open-btn,.pg-open').forEach(function(b){ b.addEventListener('click',open); });
-  pop.querySelector('.pg-x').addEventListener('click',close);
-  pop.addEventListener('click',function(e){ if(e.target===pop) close(); });
-  document.addEventListener('keydown',function(e){ if(e.key==='Escape'&&!pop.hidden) close(); });
-})();
-</script>
+
 </body>
 </html>
